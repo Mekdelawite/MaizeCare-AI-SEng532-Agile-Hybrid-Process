@@ -1,8 +1,8 @@
 # Evidence and Assignment Readiness Audit
 
-**Audit date:** 6 December 2026  
-**Scope:** Group 9 assignment documentation and both authorized repositories  
-**Original application repository:** `Mekdelawite/AI_MAIZE_DISEASE_SYSTEM`  
+**Audit date:** 6 December 2026
+**Scope:** Group 9 assignment documentation and both authorized repositories
+**Original application repository:** `Mekdelawite/AI_MAIZE_DISEASE_SYSTEM`
 **Assignment repository:** `Mekdelawite/MaizeCare-AI-SEng532-Agile-Hybrid-Process`
 
 ## 1. Repository and Issue Inventory

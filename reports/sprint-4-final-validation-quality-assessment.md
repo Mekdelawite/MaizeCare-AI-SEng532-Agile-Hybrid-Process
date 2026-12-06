@@ -1,7 +1,7 @@
 # Sprint 4 – Final Validation and Quality Assessment
 
-**Issue:** [#12 – Quality Improvement and Final Demonstration](https://github.com/Mekdelawite/MaizeCare-AI-SEng532-Agile-Hybrid-Process/issues/12)  
-**Assessment date:** 6 December 2026  
+**Issue:** [#12 – Quality Improvement and Final Demonstration](https://github.com/Mekdelawite/MaizeCare-AI-SEng532-Agile-Hybrid-Process/issues/12)
+**Assessment date:** 6 December 2026
 **Status:** Incomplete
 
 ## 1. Objective

@@ -1,7 +1,7 @@
 # Sprint 3 – Agricultural Advisory, Weather, and Notification Assessment
 
-**Issue:** [#11 – Agricultural Advisory and System Integration](https://github.com/Mekdelawite/MaizeCare-AI-SEng532-Agile-Hybrid-Process/issues/11)  
-**Assessment date:** 6 December 2026  
+**Issue:** [#11 – Agricultural Advisory and System Integration](https://github.com/Mekdelawite/MaizeCare-AI-SEng532-Agile-Hybrid-Process/issues/11)
+**Assessment date:** 6 December 2026
 **Status:** Assessment incomplete
 
 ## 1. Scope
