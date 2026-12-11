@@ -4,7 +4,7 @@
 
 | Slide | Suggested content | Evidence |
 |---|---|---|
-| 1 | Title, course, Group 9, members | Team charter |
+| 1 | Title, course, Group 7, members | Team charter |
 | 2 | Assignment objectives and MaizeCare AI context | Topic plan |
 | 3 | Hybrid process selected: Scrum, Kanban, XP, Lean, plan-driven governance | Literature review and project plan |
 | 4 | Agile at Scale and process tailoring rationale | Case studies |
